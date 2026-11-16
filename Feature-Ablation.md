@@ -1,4 +1,4 @@
-# feature가 무엇을 배웠는지 확인하기
+# 특징군 ablation
 
 feature 수를 늘리면 동일한 정보의 변형도 늘어난다. V13에서는 439개 raw feature와 ticker·횡단면 변환을 포함한 3,511개 후보가 있었다. 작은 large-move 표본에서 상관된 변형을 넓게 탐색하면 우연한 상위 feature가 생길 수 있다.
 

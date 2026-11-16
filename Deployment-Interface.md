@@ -1,4 +1,4 @@
-# 연구와 예측 인터페이스의 경계
+# 고정 예측 인터페이스
 
 [deployment/crashwatch_predict.py](https://github.com/minsu0011/crashwatch-research/blob/main/deployment/crashwatch_predict.py)는 별도로 고정한 normal-market 예측 경로다. 여러 surge 연구 중 가장 번호가 큰 폴더를 자동으로 사용하는 구조가 아니다.
 

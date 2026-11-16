@@ -1,4 +1,4 @@
-# 보존 기록에서 확인한 결과
+# 평가 설계와 결과
 
 V7은 최소 표본과 시간 전이 조건까지 포함한 70% precision 정책을 확보하지 못했다. V13 고정 정책의 confirmation fold 5는 97 alerts, precision 37.11%; fold 6은 69 alerts, 33.33%였다. recent fold 7은 309 alerts, 31.07%로 기록됐다. 배포 허용 상태는 경보 없음이었다.
 

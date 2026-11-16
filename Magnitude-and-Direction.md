@@ -1,4 +1,4 @@
-# 변동의 크기를 맞히면 방향도 맞힐까
+# 변동 크기와 방향 분리
 
 V12의 direction gate에서 volatility·range·tail feature가 많은 비중을 차지했다. 모델이 상승 방향 대신 큰 움직임 자체를 반복해서 학습한다는 문제가 있었다.
 

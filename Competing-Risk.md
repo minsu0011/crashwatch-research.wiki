@@ -1,4 +1,4 @@
-# V14의 병렬 expert
+# V14 expert와 competing risk
 
 Direct surge head는 공식 3일 상승 target을 바로 학습한다. Up-crossing hazard는 D1/D2/D3 중 처음 +5%에 닿는 날을 보조 target으로 만들어 1-(1-h1)(1-h2)(1-h3) 형태로 결합한다.
 

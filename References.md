@@ -1,4 +1,4 @@
-# 코드와 출처
+# 소스와 출처
 
 외부 scikit-learn·LightGBM·XGBoost·CatBoost 학습기는 각 프로젝트의 구현이다. 여기서 구성한 부분은 이벤트 label, forward 평가, 오류 집단·feature 비교, expert 연결과 경보 정책이다.
 

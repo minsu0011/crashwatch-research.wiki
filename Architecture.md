@@ -1,4 +1,4 @@
-# 데이터·모델·경보를 분리하기
+# 구성 요소와 데이터 흐름
 
 [downside](https://github.com/minsu0011/crashwatch-research/tree/main/downside), [surge](https://github.com/minsu0011/crashwatch-research/tree/main/surge), [deployment](https://github.com/minsu0011/crashwatch-research/tree/main/deployment)는 세 가지 다른 목적의 경로다. 급락 연구의 평가 조건을 surge의 +5% target과 섞지 않고, 최신 연구 branch를 deployment의 모델이라고 부르지 않는다.
 

@@ -1,4 +1,4 @@
-# 실험 실행 전에 준비할 것
+# 설치와 실행
 
 먼저 [deployment 안내](https://github.com/minsu0011/crashwatch-research/wiki/Deployment-Interface)로 예측 인터페이스와 연구 실행이 다름을 확인한다. 연구에는 target-valid feature frame, 고정 fold, 이전 단계 OOF score, A/B evidence 등 branch별 입력이 필요하다.
 

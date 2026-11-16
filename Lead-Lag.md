@@ -1,4 +1,4 @@
-# V11.1에서 고친 네 가지
+# V11.1 lead-lag 검증
 
 1. **lag 탐색의 다중검정.** discovery folds 0~2에서 -5~+5를 탐색한 pair별 max-|corr| 통계를 moving-block permutation으로 평가하고 pair 전체에 BH-FDR을 적용했다.
 2. **선택한 lag를 고정.** rolling window마다 좋은 lag를 다시 고르지 않고 discovery의 방향·lag로 안정성을 봤다. residual 계수도 해당 window 이전 자료로 fit한다.

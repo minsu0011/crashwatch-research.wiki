@@ -1,4 +1,4 @@
-# 종목 차이를 신호로 착각하지 않기
+# 종목 간 일반화
 
 전체 표본의 상관이나 feature 중요도가 특정 종목의 반복 사건에 기대고 있을 수 있다. downside의 ticker-independent 계열과 surge의 tickerwise map은 이 문제를 다른 방향에서 본다.
 

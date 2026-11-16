@@ -1,4 +1,4 @@
-# 경보가 실패한 이유를 좁혀 간 과정
+# 설계 변경 이력
 
 급락·dual-mode 연구에서 시작해 feature ablation과 ticker-independent 평가로 확장했다. 이후 surge의 분류 성능과 실제 경보 품질을 분리하면서 V3 all-feature ablation, V4 model zoo, V5 alert budget, V6 precision gate 계열이 이어졌다.
 
